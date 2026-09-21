@@ -66,3 +66,39 @@ footer{
     padding: 0.5rem;
 
 }
+div{
+    padding: 0.5rem;
+    margin: 0.5rem;
+}
+div.om_spelet_img{
+    padding: 0rem;
+    margin: 0rem;
+}
+.spelupplägg_img{
+    padding: 0rem;
+    margin: 0rem;
+}
+.flaggor_img{
+    padding: 0rem;
+    margin: 0rem;
+}
+.ekonomi_img{
+    padding: 0rem;
+    margin: 0rem;
+}
+.militär_img{
+    padding: 0rem;
+    margin: 0rem;
+}
+.story_img{
+    padding: 0rem;
+    margin: 0rem;
+}
+.huvudkampanjen_img{
+    padding: 0rem;
+    margin: 0rem;
+}
+.mission_cd_img{
+    padding: 0rem;
+    margin: 0rem;
+}
