@@ -10,7 +10,7 @@ body{
     font-family: sans-serif;
     text-align: center;
     color: #b1850e;
-
+    
 }
 header{
     height: 100%;
@@ -19,15 +19,16 @@ header{
     padding: 1rem;
     
 }
-nav a{
-    height: 100%;
+nav {
     background: #C9A227;
+    padding: 0.5rem;
+    display: flex;
+}
+nav a{
     color: #ffffff;
-    padding: 1rem;
     text-decoration: none;
-    padding-left: 8rem;
-    
-
+    margin-left: auto;
+    margin-right: auto;
 }
 nav a:hover{
     color: #A63A2C;
@@ -36,10 +37,9 @@ nav a:hover{
 main{
     height: 100%;
     width: 100%;
-    display: flex;
-    flex-direction: column;
     background: #E8D9B5;
-    
+    margin-left: auto;
+    margin-right: auto;
     
 }
 section{
@@ -50,12 +50,11 @@ section{
     border-radius: 5px;
     margin-left: auto;
     margin-right: auto;
+    
 }
 img{
     width: 100%;
     display: block;
-    margin-left: auto;
-    margin-right: auto;
 }
 article{
     font-size: 1.25rem;
@@ -65,4 +64,5 @@ article{
 footer{
     background: #6B1F1F;
     padding: 0.5rem;
+
 }
